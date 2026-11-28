@@ -122,6 +122,10 @@
     color: var(--white);
 }
 
+.onyx-brand {
+    text-decoration: none;
+}
+
 .onyx-socials {
     display: flex;
     gap: 24px;

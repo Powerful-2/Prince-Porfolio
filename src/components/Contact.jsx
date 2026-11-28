@@ -5,7 +5,8 @@ import "./Contact.css";
 export default function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
   const [errors, setErrors] = useState({});
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState("idle"); // idle | sending | success | error
+  const [errorDetail, setErrorDetail] = useState("");
 
   const validate = () => {
     const nextErrors = {};
@@ -19,13 +20,40 @@ export default function Contact() {
     return nextErrors;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const validationErrors = validate();
     setErrors(validationErrors);
-    if (Object.keys(validationErrors).length === 0) {
-      setSubmitted(true);
-      setFormData({ name: "", email: "", message: "" });
+    if (Object.keys(validationErrors).length > 0) return;
+
+    setStatus("sending");
+    setErrorDetail("");
+
+    const payload = new FormData();
+    payload.append("access_key", "bd83e653-3bab-4b18-b453-dd2ac6a27a2a");
+    payload.append("subject", `New Portfolio Inquiry from ${formData.name}`);
+    payload.append("from_name", "Prince Chinonso Portfolio");
+    payload.append("name", formData.name);
+    payload.append("email", formData.email);
+    payload.append("message", formData.message);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: payload
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setStatus("success");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        setStatus("error");
+        setErrorDetail(result.message || "Submission rejected by server.");
+      }
+    } catch {
+      setStatus("error");
+      setErrorDetail("Network error — check your internet connection and try again.");
     }
   };
 
@@ -87,14 +115,19 @@ export default function Contact() {
             {errors.message && <span className="onyx-error" role="alert">{errors.message}</span>}
           </div>
 
-          {submitted && (
+          {status === "success" && (
             <p className="onyx-success" role="status">
-              ✓ Message received. Thank you for reaching out!
+              ✓ Message sent! Thank you for reaching out — I'll reply soon.
+            </p>
+          )}
+          {status === "error" && (
+            <p className="onyx-error" role="alert">
+              {errorDetail || "Something went wrong sending your message. Please try again."}
             </p>
           )}
 
-          <button type="submit" className="onyx-submit-btn">
-            LET'S TALK <span aria-hidden="true">→</span>
+          <button type="submit" className="onyx-submit-btn" disabled={status === "sending"}>
+            {status === "sending" ? "SENDING..." : "LET'S TALK"} <span aria-hidden="true">→</span>
           </button>
         </form>
       </div>

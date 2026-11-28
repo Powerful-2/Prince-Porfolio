@@ -1,11 +1,12 @@
 export const personalInfo = {
-  brandName: "PRINCE.",
+  brandName: "PRINCE",
   fullName: "Prince Chinonso",
   eyebrow: "ENGINEERING × SOFTWARE × INNOVATION",
   supportingCopy:
     "I'm Prince Chinonso, an engineering-minded software developer combining engineering thinking with software to build practical solutions to real-world problems.",
   location: "Lagos, Nigeria",
   portraitBadge: "FRONTEND + SYSTEMS",
+  email: "Princetim2022@gmail.com",
   socials: {
     github: "https://github.com/Powerful-2",
     linkedin: "https://www.linkedin.com/in/prince-chinonso",
@@ -67,6 +68,39 @@ export const twoWorlds = {
     { value: "02", label: "Technical disciplines" }
   ]
 };
+
+export const coreToolkit = [
+  {
+    name: "HTML5",
+    level: "Semantic & SEO",
+    detail: "Accessible document landmarks, ARIA attributes, and structured markup."
+  },
+  {
+    name: "CSS3",
+    level: "Layout Systems",
+    detail: "CSS Grid, Flexbox, custom design tokens, and fluid editorial typography."
+  },
+  {
+    name: "JavaScript (ES6+)",
+    level: "Core Logic & APIs",
+    detail: "Async/await, REST API integration, DOM manipulation, and custom validation."
+  },
+  {
+    name: "React",
+    level: "Certified Component UI",
+    detail: "Modular architecture, hooks, state management, and Framer Motion."
+  },
+  {
+    name: "Git & GitHub",
+    level: "Version Control",
+    detail: "Branch workflows, clean commit history, and CI/CD deployment via Vercel."
+  },
+  {
+    name: "Responsive Design",
+    level: "Mobile-First",
+    detail: "Cross-device breakpoints tested from 360px phones to 1440px+ desktops."
+  }
+];
 
 export const whatIBuild = [
   {

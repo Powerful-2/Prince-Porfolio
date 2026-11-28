@@ -20,7 +20,6 @@ export default function Projects() {
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
           >
-            {/* Left / Top Editorial Metadata */}
             <div className="case-study-content">
               <div className="case-study-meta">
                 <span className="case-index">{project.id} —</span>
@@ -28,7 +27,16 @@ export default function Projects() {
               </div>
 
               <p className="case-subtitle">{project.subtitle}</p>
-              <p className="case-description">{project.description}</p>
+
+              {/* Explicit Problem & Solution */}
+              <div className="case-ps-grid">
+                <p className="case-description">
+                  <strong>Problem:</strong> {project.problem}
+                </p>
+                <p className="case-description">
+                  <strong>Solution:</strong> {project.solution}
+                </p>
+              </div>
 
               {/* Stack */}
               <div className="case-block">
@@ -61,7 +69,6 @@ export default function Projects() {
               </div>
             </div>
 
-            {/* Right / Visual Preview */}
             <div className="case-study-visual">
               <img
                 src={project.image}

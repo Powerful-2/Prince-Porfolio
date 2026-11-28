@@ -57,6 +57,57 @@
     transition: all 0.25s ease;
 }
 
+.nav-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--ink);
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.mobile-nav-drawer {
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.mobile-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding-top: 16px;
+  padding-bottom: 24px;
+  gap: 16px;
+}
+
+.mobile-nav-list a {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu-toggle,
+  .mobile-nav-drawer {
+    display: none;
+  }
+}
+
+
 .nav-cta-btn:hover {
     background-color: var(--accent);
     border-color: var(--accent);
