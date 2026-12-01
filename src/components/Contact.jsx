@@ -45,38 +45,6 @@ export default function Contact() {
     try {
       const response = await fetch("https://web3forms.com", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: "bd83e653-3bab-4b18-b453-dd2ac6a27a2a",
-          subject: `New Portfolio Inquiry from ${formData.name}`,
-          from_name: "Prince Chinonso Portfolio",
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
-        }),
-      });
-
-      const result = await response.json();
-      if (result.success) {
-        setStatus("success");
-        setFormData({ name: "", email: "", message: "" });
-      } else {
-        setStatus("error");
-        setErrorDetail(result.message || "Submission rejected by server.");
-      }
-    } catch (err) {
-      setStatus("error");
-      setErrorDetail(
-        `Connection failed (${err.message}). Check your internet and try again.`,
-      );
-    }
-
-    try {
-      const response = await fetch("https://web3forms.com", {
-        method: "POST",
         body: payload,
       });
 
@@ -89,10 +57,14 @@ export default function Contact() {
         setErrorDetail(result.message || "Submission rejected by server.");
       }
     } catch {
-      setStatus("error");
-      setErrorDetail(
-        "Network error — check your internet connection and try again.",
+      const mailtoSubject = encodeURIComponent(
+        `Portfolio Inquiry from ${formData.name}`,
       );
+      const mailtoBody = encodeURIComponent(
+        `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`,
+      );
+      window.location.href = `mailto:${personalInfo.email}?subject=${mailtoSubject}&body=${mailtoBody}`;
+      setStatus("fallback");
     }
   };
 
@@ -174,6 +146,14 @@ export default function Contact() {
               ✓ Message sent! Thank you for reaching out — I'll reply soon.
             </p>
           )}
+
+          {status === "fallback" && (
+            <p className="onyx-success" role="status">
+              ✓ Opened your email app with your message pre-filled to{" "}
+              {personalInfo.email}.
+            </p>
+          )}
+
           {status === "error" && (
             <p className="onyx-error" role="alert">
               {errorDetail ||
