@@ -28,31 +28,31 @@ export default function Projects() {
 
               <p className="case-subtitle">{project.subtitle}</p>
 
-              {/* Explicit Problem & Solution */}
+              {/* Explicit Problem & What I Built */}
               <div className="case-ps-grid">
                 <p className="case-description">
                   <strong>Problem:</strong> {project.problem}
                 </p>
                 <p className="case-description">
-                  <strong>Solution:</strong> {project.solution}
+                  <strong>What I Built:</strong> {project.whatIBuilt}
                 </p>
               </div>
 
               {/* Stack */}
               <div className="case-block">
-                <span className="case-label">Stack</span>
+                <span className="case-label">Technologies Used</span>
                 <ul className="case-tags">
-                  {project.tags.map((tag) => (
+                  {project.tags?.map((tag) => (
                     <li key={tag}>{tag}</li>
                   ))}
                 </ul>
               </div>
 
-              {/* What I Solved */}
+              {/* Key Features */}
               <div className="case-block">
-                <span className="case-label">What I solved</span>
+                <span className="case-label">Key Features</span>
                 <ul className="case-solved-list">
-                  {project.solved.map((point) => (
+                  {project.keyFeatures?.map((point) => (
                     <li key={point}>{point}</li>
                   ))}
                 </ul>
@@ -61,7 +61,7 @@ export default function Projects() {
               {/* Action Links */}
               <div className="case-actions">
                 <a href={project.liveUrl} target="_blank" rel="noreferrer" className="case-link primary">
-                  LIVE PROJECT <span aria-hidden="true">→</span>
+                  LIVE DEMO <span aria-hidden="true">→</span>
                 </a>
                 <a href={project.codeUrl} target="_blank" rel="noreferrer" className="case-link">
                   GITHUB <span aria-hidden="true">→</span>

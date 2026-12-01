@@ -6,7 +6,8 @@ export const personalInfo = {
     "I'm Prince Chinonso, an engineering-minded software developer combining engineering thinking with software to build practical solutions to real-world problems.",
   location: "Lagos, Nigeria",
   portraitBadge: "FRONTEND + SYSTEMS",
-  email: "Princetim2022@gmail.com",
+  email: "princetim2022@gmail.com",
+  whatsappUrl: "https://wa.me/2349166179639",
   socials: {
     github: "https://github.com/Powerful-2",
     linkedin: "https://www.linkedin.com/in/prince-chinonso",
@@ -16,51 +17,54 @@ export const personalInfo = {
 };
 
 export const aboutSection = {
-  eyebrow: "WHO I AM",
-  headline: "I'm curious about how things work.",
-  story:
-    "My path combines Maintenance Engineering with software development. Engineering has taught me to look beyond symptoms, understand how systems behave, and think carefully about reliability and failure. Software gives me another way to apply that mindset — turning ideas into interfaces and applications that are clear, useful and built for real people.",
+  eyebrow: "ABOUT ME",
+  headline: "Connecting Maintenance Engineering with Frontend Development.",
+  paragraphs: [
+    "I studied Maintenance Engineering at Yaba College of Technology (YABATECH), where I was trained to look past surface symptoms, understand how interconnected systems behave, and trace failures back to their root cause.",
+    "Today, I bring that same structured problem-solving discipline into frontend software development—building responsive web interfaces, React applications, and API-driven tools using HTML, CSS, JavaScript, and React.",
+    "Both disciplines ask the same core question: how does this system work under real conditions, and how can I make it more reliable and easier for people to use?"
+  ],
   pillars: [
     {
       num: "01",
       title: "Understand",
       description:
-        "I like going beneath the surface — understanding how systems work, how problems develop, and what causes them."
+        "I go beneath the surface to understand how systems work, how problems develop, and what causes them."
     },
     {
       num: "02",
       title: "Build",
       description:
-        "I turn ideas into working digital experiences through JavaScript, React and modern frontend development."
+        "I turn ideas into working digital experiences through JavaScript, React, and modern frontend development."
     },
     {
       num: "03",
       title: "Improve",
       description:
-        "I look for practical ways to simplify complexity, solve problems and make products better for the people using them."
+        "I look for practical ways to simplify complexity, solve problems, and make products better for real users."
     }
   ]
 };
 
 export const twoWorlds = {
-  eyebrow: "TWO DISCIPLINES",
+  eyebrow: "ENGINEERING × SOFTWARE",
   headline: "TWO WORLDS. ONE MINDSET.",
   closing:
-    "Different disciplines. One fundamental question: how can I understand the problem and build a better solution?",
+    "Different disciplines. Same fundamental question: how can I understand the problem and build a better solution?",
   worlds: [
     {
       title: "Maintenance Engineering",
       subtitle: "YABATECH — HND Maintenance Engineering",
       summary:
-        "Developing a foundation in systems, reliability, troubleshooting, maintenance and root-cause analysis.",
-      traits: ["Systems", "Reliability", "Troubleshooting", "Root-cause analysis"]
+        "Academic and practical training focused on diagnosing faults systematically, maintaining reliability, and understanding how mechanical and operational systems interact.",
+      traits: ["Systems thinking", "Reliability", "Troubleshooting", "Root-cause analysis"]
     },
     {
-      title: "Frontend Development",
-      subtitle: "Modern Web & React Engineering",
+      title: "Software Development",
+      subtitle: "Frontend & Web Application Engineering",
       summary:
-        "Applying the same problem-solving mindset to build responsive interfaces, React applications and API-driven experiences.",
-      traits: ["Interfaces", "Applications", "APIs", "User experience"]
+        "Applying analytical problem-solving to build clean, responsive web applications and connect user interfaces to live external data.",
+      traits: ["HTML", "CSS", "JavaScript", "React", "API integration"]
     }
   ],
   proofSignals: [
@@ -69,120 +73,108 @@ export const twoWorlds = {
   ]
 };
 
-export const coreToolkit = [
-  {
-    name: "HTML5",
-    level: "Semantic & SEO",
-    detail: "Accessible document landmarks, ARIA attributes, and structured markup."
-  },
-  {
-    name: "CSS3",
-    level: "Layout Systems",
-    detail: "CSS Grid, Flexbox, custom design tokens, and fluid editorial typography."
-  },
-  {
-    name: "JavaScript (ES6+)",
-    level: "Core Logic & APIs",
-    detail: "Async/await, REST API integration, DOM manipulation, and custom validation."
-  },
-  {
-    name: "React",
-    level: "Certified Component UI",
-    detail: "Modular architecture, hooks, state management, and Framer Motion."
-  },
-  {
-    name: "Git & GitHub",
-    level: "Version Control",
-    detail: "Branch workflows, clean commit history, and CI/CD deployment via Vercel."
-  },
-  {
-    name: "Responsive Design",
-    level: "Mobile-First",
-    detail: "Cross-device breakpoints tested from 360px phones to 1440px+ desktops."
-  }
-];
-
-export const whatIBuild = [
+export const capabilitiesList = [
   {
     num: "01",
-    title: "Responsive Interfaces",
-    description: "Responsive web experiences designed to work across devices and screen sizes."
+    title: "Responsive Website Development",
+    description:
+      "Building fast, accessible websites that adapt cleanly across mobile phones, tablets, and desktop screens.",
+    tech: ["HTML5", "CSS3", "CSS Grid & Flexbox", "Mobile-First Design"]
   },
   {
     num: "02",
-    title: "React Applications",
-    description: "Interactive interfaces and applications built with JavaScript and React."
+    title: "React Application Development",
+    description:
+      "Architecting modular, component-based web applications with predictable state management and clean code structure.",
+    tech: ["React", "JavaScript (ES6+)", "Vite", "Git & GitHub"]
   },
   {
     num: "03",
-    title: "API-Driven Experiences",
-    description: "Connecting frontend applications to real data through APIs and asynchronous workflows."
+    title: "API Integration",
+    description:
+      "Connecting frontend interfaces to live REST APIs with asynchronous data fetching, formatting, and error handling.",
+    tech: ["REST APIs", "Async / Await", "JSON", "Dynamic State"]
   },
   {
     num: "04",
-    title: "Practical Solutions",
-    description: "Breaking down complex requirements and turning them into clear, usable digital experiences."
+    title: "Interactive User Interfaces",
+    description:
+      "Creating intuitive navigation, validated forms, and purposeful motion that guide users without clutter.",
+    tech: ["JavaScript DOM", "Framer Motion", "Form Validation", "Accessibility"]
+  },
+  {
+    num: "05",
+    title: "Website Improvements & Redesigns",
+    description:
+      "Auditing existing layouts to fix responsiveness issues, improve visual hierarchy, and modernize outdated interfaces.",
+    tech: ["UI Refactoring", "Performance", "SEO Structure", "Cross-Browser Testing"]
   }
 ];
 
 export const processSteps = [
-  { num: "01", title: "UNDERSTAND", detail: "What problem are we actually solving?" },
-  { num: "02", title: "BREAK DOWN", detail: "What are the user, system and technical requirements?" },
-  { num: "03", title: "BUILD", detail: "Turn the solution into something real." },
-  { num: "04", title: "TEST", detail: "Find what doesn't work." },
-  { num: "05", title: "IMPROVE", detail: "Refine the solution based on what we learn." }
+  { num: "01", title: "Understand.", detail: "Define the real user and system problem before writing code." },
+  { num: "02", title: "Break Down.", detail: "Separate the interface, data flow, and edge cases into manageable parts." },
+  { num: "03", title: "Build.", detail: "Develop clean, modular components and responsive layouts step by step." },
+  { num: "04", title: "Test.", detail: "Verify behavior across mobile/desktop viewports, slow networks, and invalid inputs." },
+  { num: "05", title: "Improve.", detail: "Refine usability, performance, and clarity based on real feedback." }
 ];
 
 export const featuredProjects = [
   {
     id: "01",
     title: "DIGITALBANK",
-    subtitle: "A responsive multi-page banking interface",
-    description:
-      "Designed and developed a responsive banking website with multiple pages, interactive navigation, forms and mobile layouts.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    solved: [
-      "Responsive navigation",
-      "Multi-page architecture",
-      "Interactive form feedback",
-      "Mobile-first layouts"
+    subtitle: "Responsive Multi-Page FinTech Web Application",
+    problem:
+      "Digital banking platforms require high visual trust, clear content hierarchy, and frictionless navigation on small mobile screens.",
+    whatIBuilt:
+      "Designed and developed a responsive multi-page banking website featuring interactive mobile navigation, structured grid sections, and user-friendly layouts.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    keyFeatures: [
+      "Custom mobile drawer navigation menu",
+      "Multi-page layout architecture",
+      "Interactive UI states and form feedback",
+      "Mobile-first CSS Grid & Flexbox layouts"
     ],
-    image: "https://res.cloudinary.com/dz209s6jk/image/upload/v1752217398/Challenges/uskfnt1dbybgelx3viyx.jpg",
-    liveUrl: "#",
+    image: "https://unsplash.com",
+    liveUrl: "https://vercel.app",
     codeUrl: "https://github.com/Digitalbank-Landing-Page"
   },
   {
     id: "02",
     title: "WEATHER APPLICATION",
-    subtitle: "Turning live weather data into a usable experience",
-    description:
-      "Built a weather dashboard powered by the Open-Meteo REST API, presenting current conditions, hourly trends, and 7-day forecasts cleanly across devices.",
-    tags: ["JavaScript", "REST API", "HTML", "CSS"],
-    solved: [
-      "Asynchronous API integration",
-      "Hourly & 7-day forecast formatting",
-      "Location search & state updates",
-      "Graceful loading & error handling"
+    subtitle: "Real-Time Forecast & Meteorological Dashboard",
+    problem:
+      "Raw weather API responses contain dense hourly and daily metrics that are difficult for everyday users to scan quickly on mobile devices.",
+    whatIBuilt:
+      "Built an interactive weather web application powered by the Open-Meteo REST API, displaying current conditions, hourly breakdowns, and 7-day forecasts.",
+    tags: ["JavaScript (ES6+)", "Open-Meteo REST API", "HTML5", "CSS3"],
+    keyFeatures: [
+      "Asynchronous REST API data fetching",
+      "Current, hourly, and 7-day forecast views",
+      "Dynamic location search and unit formatting",
+      "Graceful loading and network error handling"
     ],
-    image: "https://res.cloudinary.com/dz209s6jk/image/upload/v1757082492/Challenges/ghcrrrc16wimfo9plqmx.jpg",
-    liveUrl: "#",
-    codeUrl: "https://github.com/Powerful-2/Weather-Application"
+    image: "https://unsplash.com",
+    liveUrl: "https://github.com/Weather-Application",
+    codeUrl: "https://github.com/Weather-Application"
   },
   {
     id: "03",
-    title: "SKYSCANNER FLIGHT SEARCH",
-    subtitle: "Component-driven travel search interface",
-    description:
-      "Developed a modular React flight discovery interface focused on reusable route cards, structured state management, and fast user filtering.",
-    tags: ["React", "JavaScript", "CSS"],
-    solved: [
-      "Reusable component architecture",
-      "Interactive search & route filtering",
-      "Predictable React state flow",
-      "Responsive card grid layout"
+    title: "SKYSCANNER REACT PROJECT",
+    subtitle: "Component-Driven Travel & Flight Search Interface",
+    problem:
+      "Flight comparison interfaces require fast state updates, clear fare presentation, and reusable route cards without visual clutter.",
+    whatIBuilt:
+      "Developed a modular React travel search interface with reusable flight cards, interactive route filtering, and responsive layout grids.",
+    tags: ["React", "JavaScript", "CSS3", "Git"],
+    keyFeatures: [
+      "Modular, reusable React component architecture",
+      "Interactive route search and filtering state",
+      "Clean fare and schedule visual hierarchy",
+      "Responsive layout across mobile and desktop"
     ],
     image: "https://unsplash.com",
-    liveUrl: "#",
+    liveUrl: "https://github.com",
     codeUrl: "https://github.com"
   }
 ];

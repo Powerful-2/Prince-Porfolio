@@ -47,8 +47,8 @@ export default function Hero() {
           <a href="#work" className="btn-editorial-primary">
             VIEW MY WORK <span aria-hidden="true">→</span>
           </a>
-          <a href="#about" className="btn-editorial-secondary">
-            ABOUT ME <span aria-hidden="true">↓</span>
+          <a href="#contact" className="btn-editorial-secondary">
+            LET'S TALK <span aria-hidden="true">→</span>
           </a>
         </div>
       </motion.div>

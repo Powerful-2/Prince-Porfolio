@@ -5,14 +5,19 @@ import "./About.css";
 export default function About() {
   return (
     <>
-      {/* SECTION 2A: WHO I AM + 3 PILLARS */}
+      {/* PRIORITY 2: ABOUT SECTION */}
       <section id="about" className="editorial-section container" aria-labelledby="about-heading">
         <div className="section-header-split">
           <div>
             <span className="editorial-eyebrow">{aboutSection.eyebrow}</span>
             <h2 id="about-heading" className="editorial-h2">{aboutSection.headline}</h2>
           </div>
-          <p className="editorial-lead-story">{aboutSection.story}</p>
+
+          <div className="about-paragraphs">
+            {aboutSection.paragraphs.map((paragraph, i) => (
+              <p key={i} className="editorial-lead-story">{paragraph}</p>
+            ))}
+          </div>
         </div>
 
         {/* 01 Understand · 02 Build · 03 Improve */}
@@ -34,11 +39,11 @@ export default function About() {
         </div>
       </section>
 
-      {/* SECTION 2B: TWO WORLDS. ONE MINDSET. */}
+      {/* PRIORITY 5: TWO WORLDS. ONE MINDSET. */}
       <section id="journey" className="two-worlds-wrapper" aria-labelledby="worlds-heading">
         <div className="container">
           <div className="worlds-top">
-            <span className="editorial-eyebrow">ENGINEERING × SOFTWARE</span>
+            <span className="editorial-eyebrow">{twoWorlds.eyebrow}</span>
             <h2 id="worlds-heading" className="editorial-h2">{twoWorlds.headline}</h2>
           </div>
 
@@ -66,7 +71,6 @@ export default function About() {
 
           <p className="worlds-closing">“{twoWorlds.closing}”</p>
 
-          {/* Grounded Proof Signals (No Fake Vanity Numbers) */}
           <div className="proof-strip">
             {twoWorlds.proofSignals.map((signal) => (
               <div key={signal.label} className="proof-item">

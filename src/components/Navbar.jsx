@@ -12,7 +12,7 @@ export default function Navbar() {
     { label: "Work", id: "work" },
     { label: "Skills", id: "skills" },
     { label: "Journey", id: "journey" },
-    { label: "Contact", id: "contact" }
+    /* { label: "Contact", id: "contact" } */
   ];
 
   const handleMobileNav = (e, targetId) => {
@@ -27,6 +27,19 @@ export default function Navbar() {
       }
     }, 120);
   };
+
+  <a
+    href="#home"
+    className="editorial-logo"
+    onClick={(e) => {
+      e.preventDefault();
+      setMenuOpen(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.history.pushState(null, "", window.location.pathname);
+    }}
+  >
+    {personalInfo.brandName}
+  </a>;
 
   return (
     <motion.header

@@ -135,6 +135,12 @@
     list-style: none;
 }
 
+.about-paragraphs {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .world-traits li {
     background-color: var(--surface);
     color: var(--ink);

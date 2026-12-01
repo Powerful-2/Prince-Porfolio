@@ -3,6 +3,7 @@
     color: var(--white);
     padding-top: 88px;
     padding-bottom: 48px;
+    scroll-margin-top: 76px;
 }
 
 .onyx-contact-grid {
@@ -15,9 +16,9 @@
 
 .onyx-left h2 {
     color: var(--white);
-    font-size: clamp(34px, 4.5vw, 56px);
+    font-size: clamp(32px, 4.2vw, 52px);
     font-weight: 800;
-    line-height: 1.05;
+    line-height: 1.08;
     letter-spacing: -0.03em;
     margin-bottom: 20px;
 }
@@ -29,10 +30,40 @@
     max-width: 440px;
 }
 
+/* Compact Icon + Label Row */
+.contact-icon-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.contact-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 6px;
+    color: var(--white);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-icon-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
 .onyx-form {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 22px;
 }
 
 .onyx-field {
@@ -64,13 +95,18 @@
 }
 
 .onyx-field input:focus,
-.onyx-field textarea:focus {
-    border-color: var(--accent);
-}
-
+.onyx-field textarea:focus,
 .onyx-field.error input,
 .onyx-field.error textarea {
     border-color: var(--accent);
+}
+
+.onyx-field input:-webkit-autofill,
+.onyx-field input:-webkit-autofill:hover,
+.onyx-field input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--white);
+    -webkit-box-shadow: 0 0 0px 1000px #252525 inset;
+    transition: background-color 5000s ease-in-out 0s;
 }
 
 .onyx-error {
@@ -111,7 +147,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
+    gap: 20px;
     padding-top: 32px;
 }
 
@@ -120,27 +156,43 @@
     font-size: 20px;
     font-weight: 800;
     color: var(--white);
-}
-
-.onyx-brand {
     text-decoration: none;
-}
-
-.onyx-socials {
-    display: flex;
-    gap: 24px;
-}
-
-.onyx-socials a {
-    color: rgba(255, 255, 255, 0.72);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
     transition: color 0.2s ease;
 }
 
-.onyx-socials a:hover {
+.onyx-brand:hover {
     color: var(--accent);
+}
+
+.footer-right-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-icon-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-icon-links a {
+    color: rgba(255, 255, 255, 0.72);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-icon-links a:hover {
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.onyx-copy {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.55);
 }
 
 @media (min-width: 768px) {
@@ -148,11 +200,9 @@
         flex-direction: row;
         justify-content: space-between;
     }
-}
 
-@media (min-width: 960px) {
-    .onyx-contact-grid {
-        grid-template-columns: 1fr 1.1fr;
-        gap: 80px;
+    .footer-right-group {
+        flex-direction: row;
+        gap: 28px;
     }
 }
