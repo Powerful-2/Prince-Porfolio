@@ -18,7 +18,7 @@ export const personalInfo = {
 
 export const aboutSection = {
   eyebrow: "ABOUT ME",
-  headline: "Connecting Maintenance Engineering with Frontend Development.",
+  headline: "Linking Frontend Development to Maintenance Engineering.",
   paragraphs: [
     "I studied Maintenance Engineering at Yaba College of Technology (YABATECH), where I was trained to look past surface symptoms, understand how interconnected systems behave, and trace failures back to their root cause.",
     "Today, I bring that same structured problem-solving discipline into frontend software development—building responsive web interfaces, React applications, and API-driven tools using HTML, CSS, JavaScript, and React.",
@@ -41,7 +41,7 @@ export const aboutSection = {
       num: "03",
       title: "Improve",
       description:
-        "I look for practical ways to simplify complexity, solve problems, and make products better for real users."
+        "I look for practical ways to simplify complexity, solve problems, and make products better for the users."
     }
   ]
 };
@@ -73,7 +73,7 @@ export const twoWorlds = {
   ]
 };
 
-export const capabilitiesList = [
+export const strengthList = [
   {
     num: "01",
     title: "Responsive Website Development",
@@ -123,58 +123,58 @@ export const featuredProjects = [
   {
     id: "01",
     title: "DIGITALBANK",
-    subtitle: "Responsive Multi-Page FinTech Web Application",
+    subtitle: "Multi-Page FinTech Web Application",
     problem:
-      "Digital banking platforms require high visual trust, clear content hierarchy, and frictionless navigation on small mobile screens.",
+      "Digital banking platforms require high visual trust, clear content hierarchy across multiple pages, and frictionless navigation on small mobile screens.",
     whatIBuilt:
-      "Designed and developed a responsive multi-page banking website featuring interactive mobile navigation, structured grid sections, and user-friendly layouts.",
-    tags: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      "Engineered a responsive multi-page banking website (Home, About, Careers, Blog, Contact, Login & Signup) with a custom mobile hamburger menu, real-time blog search filter, and asynchronous client-side form messaging.",
+    tags: ["HTML5", "CSS3", "JavaScript (ES6+)", "EmailJS", "SEO"],
     keyFeatures: [
-      "Custom mobile drawer navigation menu",
-      "Multi-page layout architecture",
-      "Interactive UI states and form feedback",
-      "Mobile-first CSS Grid & Flexbox layouts"
+      "Multi-page architecture with protected demo login & signup validation",
+      "Real-time blog title search filter & interactive recruitment job board",
+      "Custom mobile-first navigation drawer & fluid desktop grid",
+      "Complete OpenGraph metadata, sitemap.xml, and robots.txt setup"
     ],
-    image: "https://unsplash.com",
-    liveUrl: "https://vercel.app",
-    codeUrl: "https://github.com/Digitalbank-Landing-Page"
+    image: "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/drvrrf1ktzojmosdilxt.jpg",
+    liveUrl: "https://powerful-2.github.io/Digitalbank-Landing-Page/",
+    codeUrl: "https://github.com/Powerful-2/Digitalbank-Landing-Page"
   },
   {
     id: "02",
     title: "WEATHER APPLICATION",
     subtitle: "Real-Time Forecast & Meteorological Dashboard",
     problem:
-      "Raw weather API responses contain dense hourly and daily metrics that are difficult for everyday users to scan quickly on mobile devices.",
+      "Translating plain-text city searches into accurate coordinates and presenting dense hourly and 7-day forecast metrics cleanly without slowing down mobile users.",
     whatIBuilt:
-      "Built an interactive weather web application powered by the Open-Meteo REST API, displaying current conditions, hourly breakdowns, and 7-day forecasts.",
+      "Built a responsive weather dashboard powered by a two-stage Open-Meteo API pipeline (Geocoding + Forecast APIs) with in-memory caching for instant day-selector switching.",
     tags: ["JavaScript (ES6+)", "Open-Meteo REST API", "HTML5", "CSS3"],
     keyFeatures: [
-      "Asynchronous REST API data fetching",
-      "Current, hourly, and 7-day forecast views",
-      "Dynamic location search and unit formatting",
-      "Graceful loading and network error handling"
+      "Two-stage Geocoding-to-Forecast asynchronous API pipeline",
+      "In-memory forecast caching for instant hourly day switching without extra API calls",
+      "Current telemetry (Feels Like, Humidity, Wind, Precipitation) + 7-day outlook",
+      "IIFE scope isolation and adaptive mobile-to-tablet responsive layouts"
     ],
-    image: "https://unsplash.com",
-    liveUrl: "https://github.com/Weather-Application",
-    codeUrl: "https://github.com/Weather-Application"
+    image: "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/go73d9rjvzc8fsw13hy8.jpg",
+    liveUrl: "https://powerful-2.github.io/Weather-Application/",
+    codeUrl: "https://github.com/Powerful-2/Weather-Application"
   },
   {
     id: "03",
-    title: "SKYSCANNER REACT PROJECT",
-    subtitle: "Component-Driven Travel & Flight Search Interface",
+    title: "SKYSCANNER FLIGHT SCHEDULE",
+    subtitle: "Interactive Flight Departure Selector (Forage Virtual Experience)",
     problem:
-      "Flight comparison interfaces require fast state updates, clear fare presentation, and reusable route cards without visual clutter.",
+      "Travel booking interfaces require intuitive date selection, localized date formatting, and clear itinerary confirmation feedback.",
     whatIBuilt:
-      "Developed a modular React travel search interface with reusable flight cards, interactive route filtering, and responsive layout grids.",
-    tags: ["React", "JavaScript", "CSS3", "Git"],
+      "Built an interactive flight departure schedule application in React and Vite for the Skyscanner Front-End Software Engineering virtual experience, integrating date-fns and Skyscanner Backpack design patterns.",
+    tags: ["React", "Vite", "JavaScript (ES6+)", "date-fns"],
     keyFeatures: [
-      "Modular, reusable React component architecture",
-      "Interactive route search and filtering state",
-      "Clean fare and schedule visual hierarchy",
-      "Responsive layout across mobile and desktop"
+      "Interactive departure calendar with instant React state selection",
+      "Localized weekday, day, and month formatting powered by date-fns",
+      "Action confirmation flow displaying the traveler's confirmed itinerary date",
+      "Clean, responsive travel UI modeled on Skyscanner Backpack principles"
     ],
-    image: "https://unsplash.com",
-    liveUrl: "https://github.com",
-    codeUrl: "https://github.com"
+    image: "https://content.skyscnr.com/m/65f0bc70842907d/original/Skyscanner-Saved-Image-01_1225x800_UK.png?resize=1225px:800px",
+    liveUrl: "https://skyscanner-flight-app-1.vercel.app/",
+    codeUrl: "https://github.com/Powerful-2/skyscanner-flight-app"
   }
 ];

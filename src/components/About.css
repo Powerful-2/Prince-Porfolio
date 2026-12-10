@@ -213,10 +213,12 @@
     }
 }
 
-@media (min-width: 960px) {
+@media (min-width: 1024px) {
+
+    /* Standard desktop breakpoint */
     .section-header-split {
         grid-template-columns: 1fr 1fr;
-        align-items: end;
+        align-items: start;
         gap: 48px;
     }
 }

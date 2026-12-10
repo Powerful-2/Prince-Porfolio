@@ -1,17 +1,23 @@
 import { motion } from "framer-motion";
-import { capabilitiesList, processSteps } from "../data/portfolioData";
+import { strengthList, processSteps } from "../data/portfolioData";
 import "./CapabilitiesProcess.css";
 
 export default function CapabilitiesProcess() {
   return (
     <>
-      {/* PRIORITY 4: CAPABILITIES */}
-      <section id="skills" className="editorial-section container" aria-labelledby="capabilities-heading">
+      {/* CAPABILITIES */}
+      <section
+        id="skills"
+        className="editorial-section container"
+        aria-labelledby="capabilities-heading"
+      >
         <span className="editorial-eyebrow">WHAT I DELIVER</span>
-        <h2 id="capabilities-heading" className="editorial-h2">CAPABILITIES</h2>
+        <h2 id="capabilities-heading" className="editorial-h2">
+          STRENGTH
+        </h2>
 
         <div className="capabilities-grid">
-          {capabilitiesList.map((item, idx) => (
+          {strengthList.map((item, idx) => (
             <motion.div
               key={item.num}
               className="capability-card"
@@ -33,11 +39,16 @@ export default function CapabilitiesProcess() {
         </div>
       </section>
 
-      {/* PRIORITY 6: METHODOLOGY */}
-      <section className="editorial-section container" aria-labelledby="process-heading">
+      {/* METHODOLOGY */}
+      <section
+        className="editorial-section container"
+        aria-labelledby="process-heading"
+      >
         <div className="process-header">
           <span className="editorial-eyebrow">METHODOLOGY</span>
-          <h2 id="process-heading" className="editorial-h2">HOW I THINK</h2>
+          <h2 id="process-heading" className="editorial-h2">
+            HOW I THINK
+          </h2>
         </div>
 
         <div className="process-list">
