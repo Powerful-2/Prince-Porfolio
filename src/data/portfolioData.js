@@ -136,7 +136,7 @@ export const featuredProjects = [
       "Complete OpenGraph metadata, sitemap.xml, and robots.txt setup"
     ],
     image: "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/drvrrf1ktzojmosdilxt.jpg",
-    liveUrl: "https://powerful-2.github.io/Digitalbank-Landing-Page/",
+    liveUrl: "https://digitalbank-landing-page-phi.vercel.app/",
     codeUrl: "https://github.com/Powerful-2/Digitalbank-Landing-Page"
   },
   {
@@ -155,7 +155,7 @@ export const featuredProjects = [
       "IIFE scope isolation and adaptive mobile-to-tablet responsive layouts"
     ],
     image: "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/go73d9rjvzc8fsw13hy8.jpg",
-    liveUrl: "https://powerful-2.github.io/Weather-Application/",
+    liveUrl: "https://weather-application-bay-theta.vercel.app/",
     codeUrl: "https://github.com/Powerful-2/Weather-Application"
   },
   {
