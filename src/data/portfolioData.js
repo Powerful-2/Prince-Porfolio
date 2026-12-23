@@ -18,11 +18,12 @@ export const personalInfo = {
 
 export const aboutSection = {
   eyebrow: "ABOUT ME",
-  headline: "Linking Frontend Development to Maintenance Engineering.",
+  headline: "Linking Maintenance Engineering with Frontend Development.",
   paragraphs: [
-    "I studied Maintenance Engineering at Yaba College of Technology (YABATECH), where I was trained to look past surface symptoms, understand how interconnected systems behave, and trace failures back to their root cause.",
-    "Today, I bring that same structured problem-solving discipline into frontend software development—building responsive web interfaces, React applications, and API-driven tools using HTML, CSS, JavaScript, and React.",
-    "Both disciplines ask the same core question: how does this system work under real conditions, and how can I make it more reliable and easier for people to use?"
+    "At Yaba College of Technology (YABATECH) I studied Maintenance Engineering, where I developed the discipline of looking beyond surface-level symptoms, understanding interconnected systems, and tracing failures to their root causes.",
+    "Today, I bring that same engineering mindset into frontend software development, building responsive web interfaces, interactive React applications, and API-driven digital solutions using HTML, CSS, JavaScript, and React.",
+    "To me, engineering and software development share a fundamental principle: understanding how systems behave, solving problems at their root, and building solutions that are reliable, efficient, and intuitive to use.",
+    "I don't just build interfaces. I approach them with an engineering mindset—thinking about how they function, how users interact with them, and how they can be improved."
   ],
   pillars: [
     {
@@ -41,7 +42,7 @@ export const aboutSection = {
       num: "03",
       title: "Improve",
       description:
-        "I look for practical ways to simplify complexity, solve problems, and make products better for the users."
+        "I look for practical ways to simplify complexity, solve problems, and make products better for real users."
     }
   ]
 };
@@ -123,7 +124,7 @@ export const featuredProjects = [
   {
     id: "01",
     title: "DIGITALBANK",
-    subtitle: "Multi-Page FinTech Web Application",
+    subtitle: "FinTech Web Application",
     problem:
       "Digital banking platforms require high visual trust, clear content hierarchy across multiple pages, and frictionless navigation on small mobile screens.",
     whatIBuilt:

@@ -1,16 +1,54 @@
-# React + Vite
+# Prince Chinonso — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Prince Chinonso — engineering-minded frontend developer combining Maintenance Engineering discipline with modern web development.
 
-Currently, two official plugins are available:
+Live site: _(https://prince-porfolio.vercel.app/)_  
+GitHub: [github.com/Powerful-2](https://github.com/Powerful-2)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I studied Maintenance Engineering at Yaba College of Technology (YABATECH). That training taught me to diagnose systems, trace problems to their root cause, and improve reliability. I now apply the same mindset to frontend development — building clean, responsive, and practical web interfaces with React, JavaScript, and modern tools.
 
-## Expanding the ESLint configuration
+Core approach: Understand → Build → Improve.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Featured Projects
+
+| Project                    | Description                                                                               | Live                                                      | Code                                                           |
+| -------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------------- | -------------------------------------------------------------- |
+| Digitalbank                | Multi-page FinTech website with custom mobile navigation, blog search, and form handling  | [Live](https://digitalbank-landing-page-phi.vercel.app/)  | [Repo](https://github.com/Powerful-2/Digitalbank-Landing-Page) |
+| Weather Application        | Real-time weather dashboard using Open-Meteo Geocoding + Forecast APIs with caching       | [Live](https://weather-application-bay-theta.vercel.app/) | [Repo](https://github.com/Powerful-2/Weather-Application)      |
+| Skyscanner Flight Schedule | Interactive departure date selector built for the Skyscanner Front-End virtual experience | [Live](https://skyscanner-flight-app-1.vercel.app/)       | [Repo](https://github.com/Powerful-2/skyscanner-flight-app)    |
+
+---
+
+## Tech Stack
+
+- Frontend: React 19, Vite, JavaScript (ES6+)
+- Styling: Custom CSS (editorial design system)
+- Animation: Framer Motion
+- Icons: Lucide React
+- Forms: Web3Forms + mailto fallback
+- Version Control: Git & GitHub
+
+---
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/Powerful-2/Prince-Porfolio.git
+cd Prince-Porfolio
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```

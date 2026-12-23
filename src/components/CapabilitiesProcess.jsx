@@ -1,30 +1,47 @@
 import { motion } from "framer-motion";
 import { strengthList, processSteps } from "../data/portfolioData";
+import {
+  EDITORIAL_EASE,
+  SPRING_TACTILE,
+  staggerContainer,
+  staggerItem,
+} from "../utils/motion";
 import "./CapabilitiesProcess.css";
 
 export default function CapabilitiesProcess() {
   return (
     <>
-      {/* CAPABILITIES */}
+      {/* STRENGTHS */}
       <section
         id="skills"
         className="editorial-section container"
         aria-labelledby="capabilities-heading"
       >
-        <span className="editorial-eyebrow">WHAT I DELIVER</span>
-        <h2 id="capabilities-heading" className="editorial-h2">
-          STRENGTH
-        </h2>
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.7, ease: EDITORIAL_EASE }}
+        >
+          <span className="editorial-eyebrow">CORE STRENGTHS</span>
+          <h2 id="capabilities-heading" className="editorial-h2">
+            STRENGTHS
+          </h2>
+        </motion.div>
 
-        <div className="capabilities-grid">
-          {strengthList.map((item, idx) => (
+        <motion.div
+          className="capabilities-grid"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+        >
+          {strengthList.map((item) => (
             <motion.div
               key={item.num}
               className="capability-card"
-              initial={{ opacity: 0, y: 18 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.4, delay: idx * 0.08 }}
+              variants={staggerItem}
+              whileHover={{ y: -5, transition: SPRING_TACTILE }}
             >
               <span className="cap-index">{item.num} —</span>
               <h3>{item.title}</h3>
@@ -36,7 +53,7 @@ export default function CapabilitiesProcess() {
               </ul>
             </motion.div>
           ))}
-        </div>
+        </motion.div>
       </section>
 
       {/* METHODOLOGY */}
@@ -44,22 +61,31 @@ export default function CapabilitiesProcess() {
         className="editorial-section container"
         aria-labelledby="process-heading"
       >
-        <div className="process-header">
+        <motion.div
+          className="process-header"
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.7, ease: EDITORIAL_EASE }}
+        >
           <span className="editorial-eyebrow">METHODOLOGY</span>
           <h2 id="process-heading" className="editorial-h2">
             HOW I THINK
           </h2>
-        </div>
+        </motion.div>
 
-        <div className="process-list">
+        <motion.div
+          className="process-list"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.15 }}
+        >
           {processSteps.map((step, idx) => (
             <motion.div
               key={step.num}
               className="process-row"
-              initial={{ opacity: 0, x: -16 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: idx * 0.07 }}
+              variants={staggerItem}
             >
               <span className="process-num">
                 {step.num} {idx < processSteps.length - 1 ? "↓" : ""}
@@ -68,7 +94,7 @@ export default function CapabilitiesProcess() {
               <p className="process-detail">{step.detail}</p>
             </motion.div>
           ))}
-        </div>
+        </motion.div>
       </section>
     </>
   );

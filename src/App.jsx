@@ -1,3 +1,4 @@
+import { MotionConfig } from "framer-motion";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -7,7 +8,7 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <Navbar />
       <main>
         <Hero />
@@ -16,7 +17,7 @@ function App() {
         <CapabilitiesProcess />
       </main>
       <Contact />
-    </>
+    </MotionConfig>
   );
 }
 

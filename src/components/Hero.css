@@ -148,6 +148,16 @@
     box-shadow: 0 8px 20px rgba(17, 17, 17, 0.08);
 }
 
+.title-line-mask {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 4px;
+}
+
+.title-line-mask>span {
+    display: block;
+}
+
 .spec-dot {
     width: 7px;
     height: 7px;
