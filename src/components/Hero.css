@@ -11,6 +11,7 @@
 .hero-eyebrow {
     display: inline-block;
     font-family: var(--font-display);
+    white-space: nowrap;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.14em;
@@ -60,10 +61,10 @@
 
 .portrait-bg-type {
     position: absolute;
-    top: -18px;
-    right: 8px;
+    top: -16px;
+    right: 16px;
     font-family: var(--font-display);
-    font-size: 64px;
+    font-size: clamp(42px, 5vw, 64px);
     font-weight: 800;
     letter-spacing: -0.04em;
     color: rgba(17, 17, 17, 0.06);
@@ -165,6 +166,18 @@
     background-color: var(--accent);
 }
 
+/* Add this at the bottom of the file for the tablet view */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .hero-supporting-text {
+        font-size: 15px;
+        max-width: 600px;
+    }
+
+        .btn-editorial-secondary {
+            margin-left: auto;
+        }
+}
+
 /* Desktop 55% / 45% Split */
 @media (min-width: 960px) {
     .editorial-hero {
@@ -177,6 +190,30 @@
     }
 
     .editorial-portrait-frame {
-        height: 510px;
+        max-width: 500px;
+        height: 580px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* ... existing tablet rules ... */
+
+    .editorial-portrait-img {
+        height: 100%;
+        /* transform: scale(1.1); */
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-btn-group {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .btn-editorial-primary,
+    .btn-editorial-secondary {
+        padding: 12px 16px;
+        font-size: 14px;
+        white-space: nowrap;
     }
 }

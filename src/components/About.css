@@ -147,7 +147,8 @@
     font-family: var(--font-display);
     font-size: 13px;
     font-weight: 700;
-    padding: 6px 14px;
+    padding: 6px 5px;
+    /* padding: 6px 14px; */
     border-radius: 4px;
     border: 1px solid var(--border);
 }
@@ -214,11 +215,22 @@
 }
 
 @media (min-width: 1024px) {
-
-    /* Standard desktop breakpoint */
     .section-header-split {
         grid-template-columns: 1fr 1fr;
         align-items: start;
         gap: 48px;
+    }
+}
+
+@media (min-width: 960px) {
+    .section-header-split {
+        grid-template-columns: 0.9fr 1.1fr;
+        align-items: start;
+        gap: 56px;
+    }
+
+    .section-header-split>div:first-child {
+        position: sticky;
+        top: 110px;
     }
 }

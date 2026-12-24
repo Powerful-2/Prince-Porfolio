@@ -44,7 +44,7 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: EDITORIAL_EASE }}
     >
       <nav className="editorial-nav container" aria-label="Primary Navigation">
-        {<a
+        <a
           href="#home"
           className="editorial-logo"
           onClick={(e) => {
@@ -55,7 +55,7 @@ export default function Navbar() {
           }}
         >
           {personalInfo.brandName}
-        </a>}
+        </a>
 
         <ul className="editorial-nav-links">
           {navItems.map((item) => (
